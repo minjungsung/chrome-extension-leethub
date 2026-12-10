@@ -12,6 +12,6 @@ concurrency:
   cancel-in-progress: true
 jobs:
   scan:
-    uses: minjungsung/.github/.github/workflows/secret-scanning.yml@786b005e3ad3a3aeaea3c06d79d7bf79446064af
+    uses: minjungsung/.github/.github/workflows/secret-scanning.yml@842e52c5024a3f9a84f66291689df85a6be22099
     with:
-      policy-ref: 786b005e3ad3a3aeaea3c06d79d7bf79446064af
+      policy-ref: 842e52c5024a3f9a84f66291689df85a6be22099

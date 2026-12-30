@@ -14,4 +14,4 @@ jobs:
   scan:
     uses: minjungsung/.github/.github/workflows/secret-scanning.yml@2d13573e3ccf32c3fe25c3968a887a13bfb58cc4
     with:
-      policy-ref: 786b005e3ad3a3aeaea3c06d79d7bf79446064af
+      policy-ref: 2d13573e3ccf32c3fe25c3968a887a13bfb58cc4

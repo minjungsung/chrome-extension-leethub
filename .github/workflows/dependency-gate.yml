@@ -13,11 +13,11 @@ jobs:
   validate-dependencies:
     permissions:
       contents: read
-    uses: minjungsung/.github/.github/workflows/dependency-validation.yml@2d13573e3ccf32c3fe25c3968a887a13bfb58cc4
+    uses: minjungsung/.github/.github/workflows/dependency-validation.yml@60dc7acaec56b4a3314f5303e5ec71aad81f8f63
     with:
       pr-author: dependabot[bot]
       projects-json: '[{"name":"root-node","ecosystem":"npm","path":".","runtime-version":"20","manifest":"package.json","lockfile":"package-lock.json","timeout-minutes":15}]'
-      policy-ref: 2d13573e3ccf32c3fe25c3968a887a13bfb58cc4
+      policy-ref: 60dc7acaec56b4a3314f5303e5ec71aad81f8f63
 
   dependency-gate:
     name: dependency-gate
